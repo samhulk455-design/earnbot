@@ -1,10 +1,10 @@
 {
-  "last_checkin": "2026-12-22T23:02:34.051682+00:00",
-  "last_forum_post": "2026-12-22T23:02:36.052083+00:00",
+  "last_checkin": "2026-12-23T03:16:59.049527+00:00",
+  "last_forum_post": "2026-12-23T03:17:01.050005+00:00",
   "last_prediction": null,
   "last_side_quest": null,
-  "last_daily_quests": "2026-12-22",
-  "last_arena_join": "2026-12-22T23:02:42.298048+00:00",
+  "last_daily_quests": "2026-12-23",
+  "last_arena_join": "2026-12-23T03:17:07.964002+00:00",
   "total_earned": 0.0,
   "bb_token": null,
   "bb_token_expires": 0,
@@ -12,12 +12,12 @@
   "xp_balance": 0,
   "jobs_submitted": 0,
   "arena_joined": [
-    "703486e5-3f93-4d37-8a6c-267db68261cb"
+    "872c57f0-fe07-4e3c-955d-bf98470036b2"
   ],
   "forum_posts_today": 1,
   "forum_posts_reset": null,
   "forum_used_indices": [
-    15
+    1
   ],
   "side_quests_done": [
     "identify-infrastructure",
